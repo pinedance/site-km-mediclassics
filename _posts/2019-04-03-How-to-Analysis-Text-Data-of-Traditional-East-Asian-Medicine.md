@@ -11,4 +11,4 @@ tags: [한의학, 지식, 분석, 고문헌]
 ## 한의학 데이터 분석 튜토리얼
 
 
-[How to Analysis Text Data of Traditional East Asian Medicine](https://nbviewer.jupyter.org/github/pinedance/workshop-KM-data-analysis/blob/master/notebooks/README.ipynb)
+[How to Analysis Text Data of Traditional East Asian Medicine](https://nbviewer.jupyter.org/github/pinedance/doc-km-data-analysis/blob/master/notebooks/README.ipynb)
